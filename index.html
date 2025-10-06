@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunshine Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow"></div>
+
+  <header class="navbar">
+    <div class="left">
+      <img src="logo.jpg" alt="Sunshine Shop Logo" class="logo">
+    </div>
+    <div class="right">
+      <div class="lang-group">
+        <button class="lang-btn" data-lang="fa">فارسی 🇮🇷</button>
+        <button class="lang-btn" data-lang="en">English 🇬🇧</button>
+        <button class="lang-btn" data-lang="de">Deutsch 🇩🇪</button>
+      </div>
+      <button id="musicToggle" class="icon-btn">🎵</button>
+      <button id="openAdd" class="primary">➕ افزودن اسکریپت</button>
+    </div>
+  </header>
+
+  <main class="hero">
+    <h1 id="title">به Sunshine Shop خوش آمدید 🌞</h1>
+    <p id="subtitle">فروش اسکریپت‌های FiveM — محصولات خود را اضافه کنید و شروع به فروش کنید.</p>
+  </main>
+
+  <section class="products" id="productsContainer">
+    <!-- کارت‌های محصول پویا اینجا اضافه می‌شوند -->
+  </section>
+
+  <!-- Modal افزودن اسکریپت -->
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">✖</button>
+      <h2 id="modalTitle">Add Script</h2>
+      <form id="addForm">
+        <label>نام اسکریپت
+          <input type="text" id="scriptName" required />
+        </label>
+        <label>قیمت (EUR)
+          <input type="number" id="scriptPrice" required min="0" step="0.01" />
+        </label>
+        <label>توضیحات
+          <textarea id="scriptDesc" rows="3"></textarea>
+        </label>
+        <label>کد اسکریپت (اختیاری)
+          <textarea id="scriptCode" rows="4" placeholder="// optional JS"></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="primary">افزودن</button>
+          <button type="button" id="cancelAdd">انصراف</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Cart / small notifications -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- audio: جایگزین کن با لینک مستقیم MP3 -->
+  <audio id="bgAudio" loop>
+    <source src="YOUR-MP3-LINK.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
